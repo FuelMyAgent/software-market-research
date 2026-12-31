@@ -1,0 +1,27 @@
+{
+  "name": "fuelmyagent-software",
+  "owner": {
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com"
+  },
+  "description": "FuelMyAgent plugins for Claude: software market research.",
+  "plugins": [
+    {
+      "name": "software-market-research",
+      "source": "./",
+      "description": "Software Market Research: turn App Store and Google Play reviews into counted themes, search iPad App Store listings, list software alternatives from AlternativeTo, find GitHub repositories, see what developers ask on Stack Overflow and devRant, and get tech news briefs from Techmeme and Slashdot inside Claude. Never shows user names. Pay per result on Apify.",
+      "category": "productivity",
+      "tags": [
+        "app reviews",
+        "app store",
+        "google play",
+        "software alternatives",
+        "competitor research",
+        "github",
+        "stack overflow",
+        "developer research",
+        "tech news"
+      ]
+    }
+  ]
+}
