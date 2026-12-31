@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-31)
+
+- Works with one shared Apify connector. In the Claude app (chat and Cowork) you add the FuelMyAgent connector once, `https://mcp.apify.com/?tools=call-actor,fetch-actor-details`, and sign in to Apify. That one connector serves every FuelMyAgent plugin. The README's set-up step says how. In Claude Code and the other apps nothing changes: the plugin brings its Apify server as before.
+- Every skill has a new section, "How to start an Actor": it starts each Actor with the Actor's own tool where the plugin's server is connected, and otherwise with `call-actor` on any connected Apify connector, with a spending limit. It uses only this plugin's Actors and starts each run once.
+
 ## 1.0.0 (2026-12-31)
 
 - First release under FuelMyAgent, wrapping 9 Apify Actors through Apify's hosted MCP server (`software-market-data`).

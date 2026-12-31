@@ -1,6 +1,6 @@
 {
   "name": "software-market-research",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research software markets from your AI agent: app reviews from the Apple App Store and Google Play as themes with counts, sample size and short anonymous quotes; iPad App Store search with price, rating and version by country; software alternatives from AlternativeTo with likes, licenses and platforms; GitHub repositories by keyword, language, topic, license and last push; developer questions from Stack Overflow and rants from devRant; and tech news briefs from Techmeme and Slashdot with a link for every item. User names of reviewers and authors are never shown, every theme comes with its sample size, and stars, likes and ratings are not presented as quality scores. Reads public pages only; never posts, votes or signs in, and never asks for a GitHub token. Pay per result on your Apify account.",
   "author": {
     "name": "FuelMyAgent",
